@@ -1,4 +1,4 @@
-# RailETA – Intelligent Dynamic Train ETA Forecasting System
+# RailETA â€“ Intelligent Dynamic Train ETA Forecasting System
 
 > **Smart India Hackathon (SIH) Prototype**  
 > Problem Statement: *Dynamic Forecast of Expected Time of Arrival (ETA) for Coaching Trains*  
@@ -6,13 +6,13 @@
 
 ---
 
-## ?? Overview
+## Overview
 
 **RailETA** is a railway operations intelligence dashboard and passenger dynamic ETA forecasting system. Unlike conventional legacy systems that calculate static ETAs using Scheduled Arrival + Current Delay, RailETA dynamically simulates how delay compresses or propagates based on real-time operational parameters.
 
 ---
 
-## ? Features
+## Features
 
 - **Dynamic vs Static ETA Benchmark**: Live hero comparisons demonstrating how delay evolves across corridor sections.
 - **Flagship Trains Monitored**:
@@ -43,7 +43,7 @@
 
 ---
 
-## ??? Tech Stack & Design
+## Tech Stack & Design
 
 - **Frontend**: React 18, TypeScript, Vite
 - **Styling**: Tailwind CSS + Custom Soft Neumorphic Design (#e6ebf4)
@@ -52,7 +52,7 @@
 
 ---
 
-## ?? Running Locally
+## Running Locally
 
 `ash
 # Clone the repository
@@ -66,9 +66,20 @@ npm install
 
 # Start development server
 npm run dev
-`
+```
 
 ---
 
-## ?? Prototype Notice
+## Prototype Notice
 *Prototype Notice: Live train and ETA values are dynamically simulated for concept demonstration and hackathon evaluation. Final implementation will connect trained ML models (LightGBM/LSTM) and authorized railway operational feeds (FOIS, RTIS/NavIC).*
+
+## Demo architecture
+
+```mermaid
+flowchart LR
+  A[Scenario controls] --> B[Client-side simulation]
+  B --> C[Dynamic ETA calculation]
+  C --> D[Operations and passenger views]
+```
+
+This repository demonstrates a simulated workflow, not a validated railway forecasting service. No live railway integration or trained model accuracy is claimed.
