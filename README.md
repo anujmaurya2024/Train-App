@@ -54,7 +54,7 @@
 
 ## Running Locally
 
-`ash
+```bash
 # Clone the repository
 git clone https://github.com/anujmaurya2024/Train-App.git
 
